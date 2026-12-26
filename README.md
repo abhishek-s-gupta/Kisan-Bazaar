@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Kisan Bazaar: From farm to market. Fair prices. Stronger farmers."/>
+  <img src="hero.svg" width="100%" alt="Kisan Bazaar: From farm to market. Fair prices. Stronger farmers."/>
 </p>
 <p align="center">
-  <img src="assets/crops.svg" width="100%" alt="Crops on the marketplace"/>
+  <img src="crops.svg" width="100%" alt="Crops on the marketplace"/>
 </p>
 <p align="center">
   <strong>An AI-powered agricultural marketplace connecting farmers directly with buyers<br/>through transparent pricing, intelligent negotiation, and trusted trade.</strong>
@@ -23,7 +23,7 @@
   <a href="#-roadmap">Roadmap</a> •
   <a href="#-contributing">Contributing</a>
 </p>
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 🌱 The Vision
 Agriculture feeds the world. Farmers deserve a better marketplace.
 Traditional agricultural markets often involve multiple intermediaries, limited price transparency, and communication barriers. Kisan Bazaar is a digital marketplace where farmers showcase produce, buyers discover quality crops, and both sides negotiate directly with AI assistance.
@@ -34,7 +34,7 @@ Price uncertainty	Transparent crop listings
 Communication barriers	AI-assisted negotiation
 Lack of transaction visibility	Order tracking
 Trust concerns	Ratings and reviews
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 ✨ Features
 <table>
 <tr>
@@ -78,10 +78,10 @@ Layouts for mobile, tablet, and desktop with accessible UI components.
 </td>
 </tr>
 </table>
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 🌿 How It Works
 <p align="center">
-  <img src="assets/journey.svg" width="100%" alt="Join, Discover, Negotiate, Purchase, Track, Review"/>
+  <img src="journey.svg" width="100%" alt="Join, Discover, Negotiate, Purchase, Track, Review"/>
 </p>
 Step	Stage	What happens
 1	👨‍🌾 Join	Register as a Farmer or Buyer
@@ -92,7 +92,7 @@ Step	Stage	What happens
 6	⭐ Review	Share feedback and build trust
 🧠 A negotiation, step by step
 <p align="center">
-  <img src="assets/chat.svg" width="100%" alt="Illustrative negotiation chat"/>
+  <img src="chat.svg" width="100%" alt="Illustrative negotiation chat"/>
 </p>
 ```mermaid
 sequenceDiagram
@@ -120,7 +120,7 @@ sequenceDiagram
   <img src="public/screenshots/negotiation.png" width="48%" alt="AI negotiation"/>
   <img src="public/screenshots/orders.png" width="48%" alt="Order tracking"/>
 </p>
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 🏗️ Architecture
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,js,tailwind,nodejs,sqlite,git,github,vscode" alt="Tech stack icons"/>
@@ -174,7 +174,7 @@ KISAN-BAZAAR/
 └── README.md
 ```
 </details>
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 🚀 Quick Start
 You need: Node.js (a version your Next.js release supports; Next.js 16 requires 20.9 or later), a package manager, and a Google Gemini API key.
 ```bash
@@ -198,7 +198,7 @@ Command	Description
 `npm run build`	Create production build
 `npm run start`	Run production server
 `npm run lint`	Run code quality checks
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 🔮 Roadmap
 [ ] Live agricultural market price integration
 [ ] Multilingual support for regional farmers
@@ -218,9 +218,9 @@ Push: `git push origin feature/AmazingFeature`
 Open a Pull Request
 📄 License
 Distributed under the MIT License. See the `LICENSE` file for details.
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="divider.svg" width="100%" alt=""/>
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Growing a smarter agricultural future"/>
+  <img src="footer.svg" width="100%" alt="Growing a smarter agricultural future"/>
 </p>
 <p align="center">
   <b>🌾 Built with ❤️ for farmers, buyers, and a better agricultural ecosystem.</b><br/>
