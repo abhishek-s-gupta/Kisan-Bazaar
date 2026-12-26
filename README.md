@@ -1,258 +1,161 @@
-# 🌾 KISAN BAZAAR
-### From Farm to Market. Fair Prices. Stronger Farmers.
-
 <p align="center">
-  <strong>🚜 Empowering Farmers • Connecting Markets • Growing Together</strong>
+  <img src="assets/hero.svg" width="100%" alt="Kisan Bazaar: From farm to market. Fair prices. Stronger farmers."/>
 </p>
-
 <p align="center">
-  An AI-powered agricultural marketplace connecting farmers directly with buyers through transparent pricing, intelligent negotiation, and trusted trade.
+  <img src="assets/crops.svg" width="100%" alt="Crops on the marketplace"/>
 </p>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/NEXT.JS-16-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REACT-19-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TAILWIND_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI-GOOGLE_GEMINI-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LICENSE-MIT-22C55E?style=for-the-badge"/>
+  <strong>An AI-powered agricultural marketplace connecting farmers directly with buyers<br/>through transparent pricing, intelligent negotiation, and trusted trade.</strong>
 </p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:052E16,50:166534,100:4ADE80&height=6" width="100%"/>
+  <img src="https://img.shields.io/badge/Next.js-16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 16"/>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React 19"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 3"/>
+  <img src="https://img.shields.io/badge/AI-Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge" alt="MIT License"/>
 </p>
-
----
-
-## 🌱 THE VISION
-
-**Agriculture feeds the world. Farmers deserve a better marketplace.**
-
-Traditional agricultural markets often involve multiple intermediaries, limited price transparency, and communication barriers between farmers and buyers.
-
-Kisan Bazaar aims to change this.
-
-We are building a digital agricultural ecosystem where farmers can showcase their produce, buyers can discover quality crops, and both sides can negotiate directly with the assistance of AI.
-
-<blockquote>
-  <h3>🌾 Grow More. Earn Fairer. Trade Smarter.</h3>
-  A marketplace where technology meets agriculture and opportunities grow for everyone.
-</blockquote>
-
----
-
-## ✨ PLATFORM HIGHLIGHTS
-
+<p align="center">
+  <a href="#-the-vision">Vision</a> •
+  <a href="#-features">Features</a> •
+  <a href="#-how-it-works">How It Works</a> •
+  <a href="#-architecture">Architecture</a> •
+  <a href="#-quick-start">Quick Start</a> •
+  <a href="#-roadmap">Roadmap</a> •
+  <a href="#-contributing">Contributing</a>
+</p>
+<img src="assets/divider.svg" width="100%" alt=""/>
+🌱 The Vision
+Agriculture feeds the world. Farmers deserve a better marketplace.
+Traditional agricultural markets often involve multiple intermediaries, limited price transparency, and communication barriers. Kisan Bazaar is a digital marketplace where farmers showcase produce, buyers discover quality crops, and both sides negotiate directly with AI assistance.
+> ### 🌾 Grow More. Earn Fairer. Trade Smarter.
+Challenge	Our Approach
+Limited market access	Direct digital marketplace
+Price uncertainty	Transparent crop listings
+Communication barriers	AI-assisted negotiation
+Lack of transaction visibility	Order tracking
+Trust concerns	Ratings and reviews
+<img src="assets/divider.svg" width="100%" alt=""/>
+✨ Features
 <table>
 <tr>
-<td width="50%">
-
-### 🛒 Direct Crop Marketplace
-
-Explore and list agricultural produce with detailed information, including:
-
-- Crop descriptions
-- Quality grades
-- Harvest dates
-- Location details
-- Certification information
-
+<td width="50%" valign="top">
+🛒 Crop Marketplace
+List and explore produce with descriptions, quality grades, harvest dates, locations, and certifications.
 </td>
-<td width="50%">
-
-### 🤖 AI-Powered Negotiation
-
-Smart negotiation assistance powered by Google Gemini.
-
-- Intelligent price suggestions
-- Counter-offer insights
-- AI-assisted conversations
-- Better-informed buying decisions
-
+<td width="50%" valign="top">
+🤖 AI Negotiation
+Google Gemini offers price suggestions, counter-offer insights, and assisted conversations.
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-### 🔐 Secure Authentication
-
-A role-based authentication experience.
-
-- JWT-based authentication
-- Password hashing with bcrypt
-- Farmer and Buyer profiles
-- Profile switching functionality
-
+<td valign="top">
+🔐 Authentication
+JWT sessions, bcrypt password hashing, Farmer and Buyer profiles, and profile switching.
 </td>
-<td width="50%">
-
-### 🚚 Smart Order Tracking
-
-Keep track of agricultural transactions.
-
-- Order confirmation
-- Processing and dispatch
-- Delivery status
-- Order history
-
+<td valign="top">
+🚚 Order Tracking
+Follow orders from confirmation through dispatch and delivery, with full history.
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-### 💳 Interactive Payment Experience
-
-A simulated escrow-style checkout experience.
-
-- Interactive payment interface
-- Order payment summary
-- Payment confirmation feedback
-- Transaction status experience
-
+<td valign="top">
+💳 Payment Experience
+A simulated escrow-style checkout with payment summary and confirmation. No real money moves.
 </td>
-<td width="50%">
-
-### ⭐ Ratings & Reviews
-
-Build trust across the agricultural marketplace.
-
-- Buyer and seller feedback
-- Product ratings
-- Transparent reviews
-- Community trust indicators
-
+<td valign="top">
+⭐ Ratings & Reviews
+Buyer and seller feedback and product ratings that build community trust.
 </td>
 </tr>
 <tr>
-<td width="50%">
-
-### 🌓 Adaptive Theme
-
-A modern interface with two visual modes.
-
-- Dark mode
-- Light mode
-- Theme persistence
-- Consistent styling
-
+<td valign="top">
+🌓 Adaptive Theme
+Dark and light modes with theme persistence.
 </td>
-<td width="50%">
-
-### 📱 Responsive Experience
-
-Designed for modern devices.
-
-- Mobile-friendly layouts
-- Tablet compatibility
-- Desktop experience
-- Accessible UI components
-
+<td valign="top">
+📱 Responsive Design
+Layouts for mobile, tablet, and desktop with accessible UI components.
 </td>
 </tr>
 </table>
+<img src="assets/divider.svg" width="100%" alt=""/>
+🌿 How It Works
+<p align="center">
+  <img src="assets/journey.svg" width="100%" alt="Join, Discover, Negotiate, Purchase, Track, Review"/>
+</p>
+Step	Stage	What happens
+1	👨‍🌾 Join	Register as a Farmer or Buyer
+2	🌾 Discover	Browse produce and listings
+3	💬 Negotiate	Chat and explore price suggestions
+4	🛍️ Purchase	Order through the checkout
+5	🚚 Track	Follow progress and delivery
+6	⭐ Review	Share feedback and build trust
+🧠 A negotiation, step by step
+<p align="center">
+  <img src="assets/chat.svg" width="100%" alt="Illustrative negotiation chat"/>
+</p>
+```mermaid
+sequenceDiagram
+    actor B as 🛍️ Buyer
+    participant K as 🌾 Kisan Bazaar
+    participant G as 🤖 Gemini
+    actor F as 👨‍🌾 Farmer
+    B->>K: Make an offer
+    K->>G: Share negotiation context
+    G-->>K: Suggest price and counter-offer
+    K-->>B: Show insight
+    B->>F: Negotiate directly
+    F-->>B: Accept or counter
+```
+> [!NOTE]
+> AI suggestions are informational and are not guaranteed market prices.
+<!--
+📸 SCREENSHOTS: add the four images to public/screenshots/, then delete this comment's opening and closing lines.
 
----
-
-## 🌿 HOW KISAN BAZAAR WORKS
+## 📸 Preview
 
 <p align="center">
-  <img src="https://img.shields.io/badge/01-JOIN_THE_MARKET-166534?style=for-the-badge"/>
-  &nbsp;➜&nbsp;
-  <img src="https://img.shields.io/badge/02-DISCOVER_CROPS-15803D?style=for-the-badge"/>
-  &nbsp;➜&nbsp;
-  <img src="https://img.shields.io/badge/03-NEGOTIATE-16A34A?style=for-the-badge"/>
-  &nbsp;➜&nbsp;
-  <img src="https://img.shields.io/badge/04-PLACE_ORDER-22C55E?style=for-the-badge"/>
+  <img src="public/screenshots/home.png" width="48%" alt="Homepage"/>
+  <img src="public/screenshots/marketplace.png" width="48%" alt="Marketplace"/>
+  <img src="public/screenshots/negotiation.png" width="48%" alt="AI negotiation"/>
+  <img src="public/screenshots/orders.png" width="48%" alt="Order tracking"/>
 </p>
-
-| Step | Process | Description |
-|:---:|---|---|
-| 01 | 👨‍🌾 Join | Register as a Farmer or Buyer. |
-| 02 | 🌾 Discover | Browse agricultural produce and listings. |
-| 03 | 💬 Negotiate | Communicate and explore price suggestions. |
-| 04 | 🛍️ Purchase | Place orders through the checkout experience. |
-| 05 | 🚚 Track | Follow order progress and delivery status. |
-| 06 | ⭐ Review | Share feedback and build marketplace trust. |
-
----
-
-## 📸 APPLICATION PREVIEW
-
+<img src="assets/divider.svg" width="100%" alt=""/>
+🏗️ Architecture
 <p align="center">
-  <strong>Designed for a modern agricultural marketplace.</strong>
-  <br/>
-  <i>Clean layouts. Fresh colors. Seamless interactions.</i>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,js,tailwind,nodejs,sqlite,git,github,vscode" alt="Tech stack icons"/>
 </p>
-
-<!-- Add your actual screenshots in the public/screenshots directory -->
-
-<p align="center">
-  <img src="public/screenshots/home.png" width="48%" alt="Kisan Bazaar Homepage"/>
-  <img src="public/screenshots/marketplace.png" width="48%" alt="Crop Marketplace"/>
-</p>
-
-<p align="center">
-  <img src="public/screenshots/negotiation.png" width="48%" alt="AI Negotiation"/>
-  <img src="public/screenshots/orders.png" width="48%" alt="Order Tracking"/>
-</p>
-
-<p align="center">
-  <sub>Marketplace • AI Negotiation • Order Management • Buyer Experience</sub>
-</p>
-
----
-
-## 🧠 AI-POWERED AGRICULTURAL NEGOTIATION
-
-Kisan Bazaar integrates Google's Gemini AI to assist buyers and farmers during price discussions.
-
-**The AI assistant focuses on:**
-
-- Understanding negotiation context.
-- Suggesting reasonable price discussions.
-- Providing counter-offer insights.
-- Helping users make informed decisions.
-
-> AI suggestions are informational and should not be treated as guaranteed market prices.
-
----
-
-## 🛠️ TECHNOLOGY STACK
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,js,tailwind,nodejs,sqlite,git,github,vscode" />
-</p>
-
-| Technology | Purpose |
-|---|---|
-| Next.js 16 | Full-stack web application |
-| React 19 | Interactive user interface |
-| Tailwind CSS 3 | Responsive styling |
-| Lucide React | Modern icon system |
-| Google Gemini API | AI-powered negotiation assistant |
-| Dexie.js | Client-side IndexedDB management |
-| SQLite3 | Server-side database storage |
-| JWT | Authentication and session tokens |
-| Bcrypt.js | Password hashing |
-| Canvas Confetti | Interactive UI feedback |
-
----
-
-## 🏗️ PROJECT ARCHITECTURE
-
+```mermaid
+flowchart LR
+    U["👤 Farmer / Buyer"] --> UI["⚛️ Next.js + React UI"]
+    UI <--> IDB[("💾 IndexedDB via Dexie")]
+    UI --> API["⚙️ API Routes"]
+    API --> AUTH["🔐 JWT + bcrypt"]
+    API <--> DB[("🗄️ SQLite")]
+    API --> AI["🤖 Google Gemini"]
+```
+Technology	Purpose
+Next.js 16	Full-stack web application
+React 19	Interactive user interface
+Tailwind CSS 3	Responsive styling
+Lucide React	Icons
+Google Gemini API	Negotiation assistant
+Dexie.js	Client-side IndexedDB
+SQLite3	Server-side storage
+JWT + Bcrypt.js	Sessions and password hashing
+Canvas Confetti	UI feedback
+<details>
+<summary><b>📁 Project structure</b></summary>
 ```text
 KISAN-BAZAAR/
-│
 ├── app/
 │   ├── api/
 │   │   ├── auth/
 │   │   └── ...
-│   │
 │   ├── globals.css
 │   ├── layout.js
 │   └── page.js
-│
 ├── src/
-│   │
 │   ├── components/
 │   │   ├── AddCropListing.jsx
 │   │   ├── AdditionalFeaturesSection.jsx
@@ -264,159 +167,62 @@ KISAN-BAZAAR/
 │   │   ├── PaymentCheckoutModal.jsx
 │   │   ├── PlaceOrderSummary.jsx
 │   │   └── RateReviewModal.jsx
-│   │
 │   └── db/
-│
+├── assets/
 ├── public/
 ├── package.json
 └── README.md
 ```
-
----
-
-## ⚙️ GETTING STARTED
-
-Get Kisan Bazaar running on your local machine.
-
-### Prerequisites
-
-- Node.js v18 or later (check compatibility with your Next.js version)
-- npm, yarn, or pnpm
-- Google Gemini API key
-
-### 1. Clone the Repository
-
+</details>
+<img src="assets/divider.svg" width="100%" alt=""/>
+🚀 Quick Start
+You need: Node.js (a version your Next.js release supports; Next.js 16 requires 20.9 or later), a package manager, and a Google Gemini API key.
 ```bash
 git clone https://github.com/YOUR_USERNAME/kissan-bazar.git
-```
-
-### 2. Navigate to the Project
-
-```bash
 cd kissan-bazar
-```
-
-### 3. Install Dependencies
-
-```bash
 npm install
 ```
-
-### 4. Configure Environment Variables
-
-Create a `.env.local` file in the project root:
-
+Create `.env.local` in the project root:
 ```env
 GEMINI_API_KEY=your_google_gemini_api_key
 JWT_SECRET=your_secure_jwt_secret
 ```
-
-**Important:** Never commit `.env.local` or expose secret API keys in frontend code.
-
-### 5. Start the Development Server
-
+> [!WARNING]
+> Never commit `.env.local` or expose secret keys in frontend code.
 ```bash
 npm run dev
 ```
-
-### 6. Open the Application
-
-Visit:
-
-```text
-http://localhost:3000
-```
-
----
-
-## 📜 AVAILABLE SCRIPTS
-
-| Command | Description |
-|---|---|
-| `npm run dev` | Start development server |
-| `npm run build` | Create production build |
-| `npm run start` | Run production server |
-| `npm run lint` | Run code quality checks |
-
----
-
-## 🔮 FUTURE ROADMAP
-
-We envision Kisan Bazaar as a complete digital ecosystem for agricultural trade.
-
-- [ ] Live agricultural market price integration
-- [ ] Multilingual support for regional farmers
-- [ ] Advanced AI crop price recommendations
-- [ ] Weather-based agricultural insights
-- [ ] Integrated real payment gateway
-- [ ] Verified farmer and buyer profiles
-- [ ] Advanced analytics dashboard
-- [ ] Real-time delivery and logistics integration
-- [ ] Mobile application
-
----
-
-## 🌍 OUR IMPACT
-
-| Challenge | Kisan Bazaar's Approach |
-|---|---|
-| Limited market access | Direct digital marketplace |
-| Price uncertainty | Transparent crop listings |
-| Communication barriers | AI-assisted negotiation |
-| Lack of transaction visibility | Order tracking |
-| Trust concerns | Ratings and reviews |
-
----
-
-## 🤝 CONTRIBUTING
-
-Contributions, ideas, bug reports, and feature requests are welcome!
-
-1. Fork the repository.
-2. Create a feature branch.
-
-```bash
-git checkout -b feature/AmazingFeature
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Add AmazingFeature"
-```
-
-4. Push your branch.
-
-```bash
-git push origin feature/AmazingFeature
-```
-
-5. Open a Pull Request.
-
----
-
-## 📄 LICENSE
-
+Open http://localhost:3000 🎉
+Command	Description
+`npm run dev`	Start development server
+`npm run build`	Create production build
+`npm run start`	Run production server
+`npm run lint`	Run code quality checks
+<img src="assets/divider.svg" width="100%" alt=""/>
+🔮 Roadmap
+[ ] Live agricultural market price integration
+[ ] Multilingual support for regional farmers
+[ ] Advanced AI crop price recommendations
+[ ] Weather-based agricultural insights
+[ ] Real payment gateway
+[ ] Verified farmer and buyer profiles
+[ ] Analytics dashboard
+[ ] Real-time delivery and logistics integration
+[ ] Mobile application
+🤝 Contributing
+Ideas, bug reports, and feature requests are welcome.
+Fork the repository
+Create a branch: `git checkout -b feature/AmazingFeature`
+Commit: `git commit -m "Add AmazingFeature"`
+Push: `git push origin feature/AmazingFeature`
+Open a Pull Request
+📄 License
 Distributed under the MIT License. See the `LICENSE` file for details.
-
----
-
+<img src="assets/divider.svg" width="100%" alt=""/>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4ADE80,50:166534,100:052E16&height=6" width="100%"/>
+  <img src="assets/footer.svg" width="100%" alt="Growing a smarter agricultural future"/>
 </p>
-
-<h1 align="center">🌾 KISAN BAZAAR</h1>
-
-<h3 align="center">Empowering Farmers. Strengthening Communities.</h3>
-
 <p align="center">
-  <strong>Growing a Smarter Agricultural Future.</strong>
-</p>
-
-<p align="center">
-  Built with ❤️ for farmers, buyers, and a better agricultural ecosystem.
-</p>
-
-<p align="center">
-  <sub>© 2026 Kisan Bazaar • All Rights Reserved</sub>
+  <b>🌾 Built with ❤️ for farmers, buyers, and a better agricultural ecosystem.</b><br/>
+  <sub>© 2026 Kisan Bazaar</sub>
 </p>
