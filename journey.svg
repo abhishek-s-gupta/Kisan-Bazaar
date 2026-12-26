@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="1200" height="180" role="img" aria-label="Join, Discover, Negotiate, Purchase, Track, Review">
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .road { stroke-dasharray: 10 10; animation: road 1s linear infinite; }
+    .ring { opacity: 0; animation: ring 9s infinite; }
+    .r2 { animation-delay: 1.5s; } .r3 { animation-delay: 3s; } .r4 { animation-delay: 4.5s; }
+    .r5 { animation-delay: 6s; } .r6 { animation-delay: 7.5s; }
+    @keyframes road { to { stroke-dashoffset: -20; } }
+    @keyframes ring { 0%, 16% { opacity: 1; } 22%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1200" height="180" rx="16" fill="#052e16"/>
+  <line class="road" x1="100" y1="72" x2="1100" y2="72" stroke="#4ade80" stroke-width="4"/>
+  <g fill="#166534" stroke="#4ade80" stroke-width="3">
+    <circle cx="100" cy="72" r="30"/><circle cx="300" cy="72" r="30"/><circle cx="500" cy="72" r="30"/>
+    <circle cx="700" cy="72" r="30"/><circle cx="900" cy="72" r="30"/><circle cx="1100" cy="72" r="30"/>
+  </g>
+  <g fill="none" stroke="#fde047" stroke-width="5">
+    <circle class="ring r1" cx="100" cy="72" r="40"/><circle class="ring r2" cx="300" cy="72" r="40"/>
+    <circle class="ring r3" cx="500" cy="72" r="40"/><circle class="ring r4" cx="700" cy="72" r="40"/>
+    <circle class="ring r5" cx="900" cy="72" r="40"/><circle class="ring r6" cx="1100" cy="72" r="40"/>
+  </g>
+  <g fill="#ffffff" font-size="22" font-weight="700">
+    <text x="100" y="80">1</text><text x="300" y="80">2</text><text x="500" y="80">3</text>
+    <text x="700" y="80">4</text><text x="900" y="80">5</text><text x="1100" y="80">6</text>
+  </g>
+  <g fill="#bbf7d0" font-size="20">
+    <text x="100" y="148">Join</text><text x="300" y="148">Discover</text><text x="500" y="148">Negotiate</text>
+    <text x="700" y="148">Purchase</text><text x="900" y="148">Track</text><text x="1100" y="148">Review</text>
+  </g>
+</svg>

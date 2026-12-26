@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Kisan Bazaar - From farm to market. Fair prices. Stronger farmers.">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#052e16"/>
+      <stop offset="1" stop-color="#166534"/>
+    </linearGradient>
+    <g id="wheat" stroke="#facc15" stroke-width="3" fill="#facc15" stroke-linecap="round">
+      <path d="M0 0 Q4 -45 0 -90" fill="none"/>
+      <ellipse cx="0" cy="-100" rx="4" ry="11" stroke="none"/>
+      <ellipse cx="-7" cy="-86" rx="4" ry="10" transform="rotate(-35 -7 -86)" stroke="none"/>
+      <ellipse cx="7" cy="-86" rx="4" ry="10" transform="rotate(35 7 -86)" stroke="none"/>
+      <ellipse cx="-7" cy="-70" rx="4" ry="10" transform="rotate(-35 -7 -70)" stroke="none"/>
+      <ellipse cx="7" cy="-70" rx="4" ry="10" transform="rotate(35 7 -70)" stroke="none"/>
+    </g>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .sway { animation: sway 3.6s ease-in-out infinite alternate; }
+    .b { animation-delay: -1.2s; }
+    .c { animation-delay: -2.4s; }
+    .glow { animation: glow 4s ease-in-out infinite alternate; }
+    .line { opacity: 0; animation: show 12s infinite; }
+    .l1 { opacity: 1; }
+    .l2 { animation-delay: 4s; }
+    .l3 { animation-delay: 8s; }
+    @keyframes sway { from { transform: rotate(-7deg); } to { transform: rotate(7deg); } }
+    @keyframes glow { from { opacity: .12; } to { opacity: .35; } }
+    @keyframes show { 0% { opacity: 0; } 4%, 30% { opacity: 1; } 34%, 100% { opacity: 0; } }
+    .cloud{animation:drift 30s linear infinite}.cloud.two{animation-duration:44s;animation-delay:-20s}
+    @keyframes drift{from{transform:translateX(-220px)}to{transform:translateX(1300px)}}
+    .bird{animation:fly 18s linear infinite}@keyframes fly{from{transform:translate(-60px,20px)}to{transform:translate(1280px,-25px)}}
+    .flap{animation:flap .5s ease-in-out infinite alternate}@keyframes flap{to{transform:scaleY(-.5)}}
+    .seed{opacity:0;animation:rise 6s ease-in infinite}@keyframes rise{20%{opacity:.9}100%{transform:translateY(-190px);opacity:0}}
+    .tractor{animation:drive 16s linear infinite}@keyframes drive{from{transform:translateX(-160px)}to{transform:translateX(1260px)}}
+    .wheel{animation:spin 1.4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="1200" height="360" rx="20" fill="url(#sky)"/>
+  <circle class="glow" cx="1050" cy="85" r="66" fill="#fde047" opacity=".2"/>
+  <circle cx="1050" cy="85" r="38" fill="#fde047"/>
+  <g fill="#fff" opacity=".13"><g class="cloud"><ellipse cx="60" cy="60" rx="60" ry="18"/><ellipse cx="85" cy="48" rx="34" ry="22"/></g><g class="cloud two"><ellipse cx="60" cy="150" rx="60" ry="18"/><ellipse cx="85" cy="138" rx="34" ry="22"/></g></g><g class="bird" stroke="#bbf7d0" stroke-width="3" fill="none"><g transform="translate(0 70)"><path class="flap" d="M-11 -5 Q-5 -9 0 0 Q5 -9 11 -5"/></g><g transform="translate(34 52)"><path class="flap" d="M-11 -5 Q-5 -9 0 0 Q5 -9 11 -5"/></g><g transform="translate(52 86)"><path class="flap" d="M-11 -5 Q-5 -9 0 0 Q5 -9 11 -5"/></g></g><path d="M0 285 Q250 215 520 280 T1200 250 V340 Q1200 360 1180 360 H20 Q0 360 0 340 Z" fill="#15803d"/>
+  <path d="M0 320 Q300 270 650 320 T1200 305 V340 Q1200 360 1180 360 H20 Q0 360 0 340 Z" fill="#14532d"/>
+
+  <text x="600" y="120" font-size="76" font-weight="800" fill="#ffffff" letter-spacing="6">KISAN BAZAAR</text>
+  <text class="line l1" x="600" y="178" font-size="28" fill="#bbf7d0">From Farm to Market</text>
+  <text class="line l2" x="600" y="178" font-size="28" fill="#bbf7d0">Fair Prices. Stronger Farmers.</text>
+  <text class="line l3" x="600" y="178" font-size="28" fill="#bbf7d0">AI-Assisted Negotiation</text>
+
+  <g transform="translate(60 350)"><g class="sway"><use href="#wheat"/></g></g>
+  <g transform="translate(105 355)"><g class="sway b"><use href="#wheat"/></g></g>
+  <g transform="translate(150 348)"><g class="sway c"><use href="#wheat"/></g></g>
+  <g transform="translate(195 356)"><g class="sway"><use href="#wheat"/></g></g>
+  <g transform="translate(1005 356)"><g class="sway b"><use href="#wheat"/></g></g>
+  <g transform="translate(1050 348)"><g class="sway"><use href="#wheat"/></g></g>
+  <g transform="translate(1095 355)"><g class="sway c"><use href="#wheat"/></g></g>
+  <g transform="translate(1140 350)"><g class="sway b"><use href="#wheat"/></g></g>
+<circle class="seed" cx="240" cy="320" r="3" fill="#fde047" style="animation-delay:-0.0s"/><circle class="seed" cx="330" cy="320" r="3" fill="#fde047" style="animation-delay:-0.7s"/><circle class="seed" cx="420" cy="320" r="3" fill="#fde047" style="animation-delay:-1.4s"/><circle class="seed" cx="510" cy="320" r="3" fill="#fde047" style="animation-delay:-2.1s"/><circle class="seed" cx="690" cy="320" r="3" fill="#fde047" style="animation-delay:-2.8s"/><circle class="seed" cx="780" cy="320" r="3" fill="#fde047" style="animation-delay:-3.5s"/><circle class="seed" cx="870" cy="320" r="3" fill="#fde047" style="animation-delay:-4.2s"/><circle class="seed" cx="960" cy="320" r="3" fill="#fde047" style="animation-delay:-4.9s"/><circle class="seed" cx="600" cy="320" r="3" fill="#fde047" style="animation-delay:-5.6s"/><g class="tractor"><path d="M10 300V268H50V240H90L100 272H135V300Z" fill="#dc2626"/><rect x="58" y="248" width="26" height="24" fill="#bae6fd"/><rect x="112" y="248" width="7" height="26" fill="#374151"/><g transform="translate(40 305)"><g class="wheel"><circle r="27" fill="#111827" stroke="#9ca3af" stroke-width="4"/><path d="M-23 0H23M0 -23V23" stroke="#facc15" stroke-width="3"/></g></g><g transform="translate(122 315)"><g class="wheel"><circle r="17" fill="#111827" stroke="#9ca3af" stroke-width="4"/><path d="M-13 0H13M0 -13V13" stroke="#facc15" stroke-width="3"/></g></g></g></svg>
